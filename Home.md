@@ -3,6 +3,8 @@
 
 　ダイビング講習やIDCなどに利用できるダイビング環境説明アプリ。
 
+　![screen shot](https://i.imgur.com/9WOmmbL.png)
+
 ## ＨＴＭＬページの変更点
 
 ### ＩＤ：backgroundSelector
